@@ -1,6 +1,6 @@
 # Hi, I'm Emil
 
-Self-taught fullstack developer in Jyväskylä, Finland, looking for my first junior developer role. Came from competitive esports (top-16 EMEA, Marvel Rivals) into software about a year ago — no CS degree, just projects and deliberate practice since.
+Self-taught fullstack developer in Jyväskylä, Finland, looking for my first junior developer role. Came from competitive esports (top-16 EMEA, Marvel Rivals) into software about a year ago — no CS degree, just projects and deliberate daily practice since.
 
 ## Stack
 
