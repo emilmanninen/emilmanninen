@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Emil
 
-<!--
-**emilmanninen/emilmanninen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught fullstack developer in Jyväskylä, Finland, looking for my first junior developer role. Came from competitive esports (top-16 EMEA, Marvel Rivals) into software about a year ago — no CS degree, just projects and deliberate practice since.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`TypeScript` · `Next.js` · `Python` · `SQL` · `Vitest` · `GitHub Actions` · `AWS fundamentals`
+
+Also building agentic AI tooling — LLM pipelines, eval harnesses, local-model workflows with Ollama.
+
+## Projects
+
+- **[RAG Eval Harness](https://github.com/emilmanninen/qaragbot)** — RAG chatbot with a proper evaluation layer for answer quality.
+- **[ToolShare](https://github.com/emilmanninen/neighborhoodapp)** — neighborhood tool-lending marketplace. Next.js/TypeScript, Supabase with RLS auth, Vitest, CI/CD to Vercel.
+- **[LoL Analytics Pipeline](https://github.com/emilmanninen/leaguefrontend)** — Python crawler feeding a Next.js/shadcn dashboard, custom low-privilege DB role, ISR caching.
+
+## Get in touch
+
+📍 Jyväskylä, Finland
+💼 [LinkedIn](https://www.linkedin.com/in/emil-manninen-78680129b/) · 🐙 [GitHub](https://github.com/emilmanninen) · ✉️ [Email](eme.manninen@gmail.com)
+
+---
