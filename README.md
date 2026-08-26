@@ -10,7 +10,7 @@ Also building agentic AI tooling — LLM pipelines, eval harnesses, local-model 
 
 ## Projects
 
-- **[RAG Eval Harness](https://github.com/emilmanninen/qaragbot)** — RAG chatbot with a proper evaluation layer for answer quality.
+- **[RAG Chatbot + Eval Harness](https://github.com/emilmanninen/qaragbot)** — RAG chatbot with a proper evaluation layer for answer quality.
 - **[ToolShare](https://github.com/emilmanninen/neighborhoodapp)** — neighborhood tool-lending marketplace. Next.js/TypeScript, Supabase with RLS auth, Vitest, CI/CD to Vercel.
 - **[LoL Analytics Pipeline](https://github.com/emilmanninen/leaguefrontend)** — Python crawler feeding a Next.js/shadcn dashboard, custom low-privilege DB role, ISR caching.
 
