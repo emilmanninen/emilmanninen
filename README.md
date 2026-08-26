@@ -4,7 +4,7 @@ Self-taught fullstack developer in Jyväskylä, Finland, looking for my first ju
 
 ## Stack
 
-`TypeScript` · `Next.js` · `Python` · `SQL` · `Vitest` · `GitHub Actions` · `AWS fundamentals`
+`Python` · `TypeScript` · `Next.js` ·  `SQL` · `Vitest` · `GitHub Actions` · `AWS fundamentals`
 
 Also building agentic AI tooling — LLM pipelines, eval harnesses, local-model workflows with Ollama.
 
