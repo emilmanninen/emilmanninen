@@ -17,6 +17,6 @@ Also building agentic AI tooling — LLM pipelines, eval harnesses, local-model 
 ## Get in touch
 
 📍 Jyväskylä, Finland
-💼 [LinkedIn](https://www.linkedin.com/in/emil-manninen-78680129b/) · 🐙 [GitHub](https://github.com/emilmanninen) · ✉️ [Email](eme.manninen@gmail.com)
+💼 [LinkedIn](https://www.linkedin.com/in/emil-manninen-78680129b/) · 🐙 [GitHub](https://github.com/emilmanninen) · ✉️ [Email](mailto:eme.manninen@gmail.com)
 
 ---
